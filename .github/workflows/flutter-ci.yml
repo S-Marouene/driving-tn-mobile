@@ -45,6 +45,9 @@ jobs:
       - name: Generate Android platform files
         run: flutter create --platforms android --org com.manus .
 
+      - name: Remove generated template test
+        run: rm -f test/widget_test.dart
+
       - name: Generate demo audio asset
         run: python3 tools/make_audio.py
 
